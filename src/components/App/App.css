@@ -1,0 +1,83 @@
+body, 
+html, 
+#root{
+  height: 100%;
+}
+html{
+  font-size: 10px;
+}
+h1{
+  padding: 0.77rem 0;
+  background-color: #b16d22 ;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  color: #fff;
+}
+h1.highlight{
+  color: rgb(46 , 113 , 238);
+}
+a{
+  text-decoration: none;
+  color: #fff;
+ 
+}
+h2{
+  font-family:"Montserrat", sans-serif;
+  font-size: 1.55rem;
+}
+.App{
+  height: 1005px ;
+  padding: 0 17% 10% 17%;
+  background-image: url("./bg1.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family : "Montserrat", sans-serif;
+  font-weight: 500;
+  color: #fff;
+  
+}
+.App.playlist{
+  display: flex;
+  justify-content : space-between;
+}
+@media only screen and (max-width: 1020px){
+  .App.playlist{
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.SearchBar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 2rem 0;
+}
+
+.SearchBar input {
+  width: 350px;
+  padding: 0.8rem;
+  text-align: center;
+}
+
+.SearchBar button {
+  margin-top: 1rem;
+  padding: 0.8rem 3rem;
+}
+
+.App-playlist {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+  width: 100%;
+}
+
+.SearchResults {
+  grid-column: 1;
+}
+
+.Playlist {
+  grid-column: 2;
+}

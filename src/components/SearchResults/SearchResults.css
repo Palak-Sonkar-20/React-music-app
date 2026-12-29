@@ -1,0 +1,20 @@
+.SearchResults {
+    width: 100%;
+    max-height: 70vh;
+    overflow-y: scroll;
+    box-sizing: border-box;
+    padding: 0.88rem;
+    background-color: rgba(95, 23, 23, 0.7);
+    box-shadow: 0 4px 2px 2px #000000;
+}
+
+.SearchResults::-webkit-scrollbar {
+    width: 0;
+    background: transparent;
+}
+
+@media only screen and (max-width: 1020px) {
+    .SearchResults {
+        margin-bottom: 2rem;
+    }
+}
